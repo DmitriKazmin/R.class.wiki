@@ -12,7 +12,7 @@ or a string, in this case the word cooties:
 
 Arguments to a function are always separated by a comma. For improved readability you can insert a newline (press enter) after any comma in the list of arguments. For instance, 
 
-`l <- list(c(1:10), letters[2:15], a, b, c, "MyFirstName")`
+![](https://github.com/DmitriKazmin/R.class/blob/Files/Screen%20Shot%202021-12-31%20at%202.04.11%20PM.png)
 
 and 
 
