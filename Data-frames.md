@@ -39,7 +39,7 @@ We can always add more columns to the data frame
 
 == is a logical operator "EQUALS TO". Do not confuse it with a mathematical operator "equals". 
 
-| is a boolean operator "OR". 
+| is a [boolean](https://en.wikipedia.org/wiki/Boolean_data_type) operator "OR". 
 
 `heavy <- subset(df, Weight.lb > 150)`
 
