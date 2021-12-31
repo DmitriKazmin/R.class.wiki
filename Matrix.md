@@ -2,7 +2,7 @@ Matrices are a type of variables used in R. They are two-dimensional arrays of n
 
 The easiest way to construct a matrix is to use a command like this: 
 
-`# Let's create a matrix and fill it with random numbers sampled from a uniform distribution`
+Let's create a matrix and fill it with random numbers sampled from a uniform distribution
 
 `mat.1 <- matrix(ncol = 5, nrow = 10, c(sample(1:100, 50)))`
 
