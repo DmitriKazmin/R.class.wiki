@@ -16,11 +16,6 @@ Arguments to a function are always separated by a comma. For improved readabilit
 
 and 
 
-`l <- list(c(1:10), 
-letters[2:15], 
-a, 
-b, 
-c, 
-"MyFirstName")`
+![](https://github.com/DmitriKazmin/R.class/blob/Files/Screen%20Shot%202021-12-31%20at%202.04.20%20PM.png)
 
 will produce the exact same output. 
