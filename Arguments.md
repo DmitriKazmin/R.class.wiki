@@ -19,3 +19,11 @@ and
 ![](https://github.com/DmitriKazmin/R.class/blob/Files/Screen%20Shot%202021-12-31%20at%202.04.20%20PM.png)
 
 will produce the exact same output. 
+
+Different functions take different kinds of arguments. Generally, you can pass all types of data (variables) to different functions; some functions also take other functions as arguments. For instance, 
+
+`apply(mat.1, 2, function(x) {sqrt(mean(x)) + 5})`
+
+will take the mean of all values in each column of matrix mat.1, take a square root of the mean and add 5. sqrt() and mean() are also functions. 
+
+
