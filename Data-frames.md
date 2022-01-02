@@ -46,7 +46,7 @@ We can always add more columns to the data frame
 `vampires <- subset(df, Eye.color == "Red")`
 
 ### Ordering a data frame
-df <- df[order(df$Age.years), ]
+`df <- df[order(df$Age.years), ]`
 
 In this example we have ordered the rows of a data frame df by the values in the "Age.years" column, in the descending order. 
 
