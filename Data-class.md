@@ -5,7 +5,7 @@ There are the following classes of data in R:
 * numeric (e.g. 2.5, pi)
 * integer (e.g. 2, 10)
 * complex (e.g. 1 + 2i)
-* character (e.g. "Dmitri Kazmin"
+* character (e.g. "Dmitri Kazmin")
 * logical (TRUE or FALSE)
 
 To find out the class of the data stored in a variable we use the class() function. 
