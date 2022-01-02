@@ -20,5 +20,5 @@ R will convert the numeral 50 to a string, to match the class of the other three
 
 `as.numeric(myVector[4]) # will give you a numeric value 50  `
 
-Other data types, such as data frames, can store the data of any class. In the case of data frames, however, each column must have the data of the same class. You can have a column of logicals, a column of character strings, a column of integers and a column of complex numbers, but you cannot mix integers and complex numbers in the same column, for example. 
+Other data types, such as [data frames](https://github.com/DmitriKazmin/R.class/wiki/Data-frames), can store the data of any class. In the case of data frames, however, each column must have the data of the same class. You can have a column of logicals, a column of character strings, a column of integers and a column of complex numbers, but you cannot mix integers and complex numbers in the same column, for example. 
 
