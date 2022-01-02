@@ -22,7 +22,7 @@ will produce letters c, d, e
 
 ### Adding data to an empty list
 
-`l1 <- list(l2, mat.1, df, c("TRUE", "TRUE", "FALSE"), c("Dmitri", "Kazmin"), c(1:10)) `
+`l1 <- list(l2, mat.1, df, c(TRUE, TRUE, FALSE), c("Dmitri", "Kazmin"), c(1:10)) `
 
 ### Addressing the members of a list
 
