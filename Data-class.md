@@ -10,7 +10,7 @@ There are the following classes of data in R:
 
 To find out the class of the data stored in a variable we use the class() function. 
 
-There is also a special data class in R called "factor". The data of all classes above can be represented as factors by using as.factor() or factor() functions. Using these functions on a list of values tells R that a variable is nominal. The factor stores the nominal values as a vector of integers in the range [ 1... k ] (where k is the number of unique values in the nominal variable), and an internal vector of character strings (the original values) mapped to these integers. Factors are useful when running statistical modeling methods such as ANOVA, generalized linear models, or for plotting. 
+There is also a special data class in R called "factor". The data of all classes above can be represented as factors by using as.factor() or factor() functions. Using these functions on a variable or a sequence of values tells R that a variable is nominal. The factor stores the nominal values as a vector of integers in the range [ 1... k ] (where k is the number of unique values in the nominal variable), and an internal vector of character strings (the original values) mapped to these integers. Factors are useful when running statistical modeling methods such as ANOVA, generalized linear models, or for plotting. 
 
 Some variable types can store only the data of the same class. For instance, [vectors](https://github.com/DmitriKazmin/R.class/wiki/Vectors) can store the data of any of the five classes above, but you cannot mix the data of different classes in the same vector. For instance, if you create a vector: 
 
