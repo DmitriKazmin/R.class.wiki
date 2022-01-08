@@ -43,7 +43,7 @@ Here we create a numeric matrix, and give rows and columns some names:
 
 ### Data frames
 
-Data frames are similar to matrices, as they are also two-dimensional arrays of data, but, unlike matrices, each column in a data frame can hold values of a different class. However, in each column you can only store values of the same class. That is, column 1 can hold logical values, but they all have to be logical, column 2 can hold integers, but all values have to be integers, etc. 
+[Data frames](https://github.com/DmitriKazmin/R.class/wiki/Data-frames) are similar to matrices, as they are also two-dimensional arrays of data, but, unlike matrices, each column in a data frame can hold values of a different class. However, in each column you can only store values of the same class. That is, column 1 can hold logical values, but they all have to be logical, column 2 can hold integers, but all values have to be integers, etc. 
 
 Here we create an empty 4x6 data frame with pre-defined data classes in each column, and at the same time we name the columns: 
 
