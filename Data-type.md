@@ -67,7 +67,7 @@ df$Blonde <- c(TRUE, TRUE, FALSE, FALSE)
 
 ### Lists
 
-Lists are linear structures that can contain characters, numbers, vectors, logicals, matrices, data frames or other lists. 
+[Lists](https://github.com/DmitriKazmin/R.class/wiki/Lists) are linear structures that can contain characters, numbers, vectors, logicals, matrices, data frames or other lists. 
 
 Here we create a list of two elements: 
 
