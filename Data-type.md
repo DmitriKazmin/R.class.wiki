@@ -20,7 +20,7 @@ Each one of these variables contains one value, and is a scalar.
 
 ### Vectors
 
-Vectors are one-dimensional arrays of data, which can have anywhere from 2 to a (theoreticallY) infinite number of values stored in it. To create a vector we use the c() function: 
+[Vectors](https://github.com/DmitriKazmin/R.class/wiki/Vectors) are one-dimensional arrays of data, which can have anywhere from 2 to a (theoreticallY) infinite number of values stored in it. To create a vector we use the c() function: 
 
 ` myVector <- c(1, 2, 3, 4, 5)` 
 ` myOtherVector <- c("My", "Name", "is", "Dmtiri") `
