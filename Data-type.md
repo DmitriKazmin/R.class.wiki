@@ -31,7 +31,7 @@ Importantly, you cannot mix the values of different classes in the same vector i
 
 ### Matrices
 
-Matrices are two-dimensional arrays of data, with data arranged in rows and columns. You can think of a matrix as a vector, that has been folded x times, where x is the number of columns in the matrix. Just as with vectors, a matrix can hold only the data of the same class. 
+[Matrices](https://github.com/DmitriKazmin/R.class/wiki/Matrix) are two-dimensional arrays of data, with data arranged in rows and columns. You can think of a matrix as a vector, that has been folded x times, where x is the number of columns in the matrix. Just as with vectors, a matrix can hold only the data of the same class. 
 
 Here we create a numeric matrix, and give rows and columns some names: 
 
